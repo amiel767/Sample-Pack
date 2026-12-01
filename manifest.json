@@ -18,8 +18,8 @@
       "name": "Upright Piano",
       "instrument": "piano",
       "file": "upright.bin",
-      "size": 32403988,
-      "sha256": "0ce8bf581af8bd8076c5eae894289d976b55bf794f349af9da3f4f04d01137ff",
+      "size": 145389524,
+      "sha256": "1a45cb50e7bd677e4bf7f1d7e38a19edbddef7914bd330e30b7d418c8b12c807",
       "url": "https://github.com/amiel767/Sample-Pack/releases/download/v1/upright.bin"
     },
     {
@@ -153,8 +153,8 @@
       "name": "Black Upright",
       "instrument": "piano",
       "file": "black_upright.bin",
-      "size": 15080731,
-      "sha256": "3db4024d8b6744bcac5a0767c3309729bd1346dfc39dfb426eca019dcd2b2731",
+      "size": 29862038,
+      "sha256": "53f8275d95bd79f58a12eda2b757a55b538dd681125ea078948ca884e782fe9d",
       "url": "https://github.com/amiel767/Sample-Pack/releases/download/v1/black_upright.bin"
     },
     {
@@ -174,15 +174,6 @@
       "size": 24169582,
       "sha256": "9359b49035cd3f2b6d95414f4f7958eacdb9091f81e081f30a59d5d285cb9b84",
       "url": "https://github.com/amiel767/Sample-Pack/releases/download/v1/ep_rhodes.bin"
-    },
-    {
-      "id": "accordion.classic",
-      "name": "Accordion",
-      "instrument": "accordion",
-      "file": "accordion.bin",
-      "size": 7297012,
-      "sha256": "51b1c7fa4381dc9a7cc933f446d44ecfb3f7f476cb3f4c11d23e390a918531b2",
-      "url": "https://github.com/amiel767/Sample-Pack/releases/download/v1/accordion.bin"
     },
     {
       "id": "brass.ensemble",
