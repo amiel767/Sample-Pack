@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": 5,
-  "updated": "2026-11-19",
+  "updated": "2026-11-13",
   "base_url": "https://github.com/amiel767/Sample-Pack/releases/download/v1/",
   "packs": [
     {
@@ -171,8 +171,8 @@
       "name": "Rhodes",
       "instrument": "ep",
       "file": "ep_rhodes.bin",
-      "size": 17186236,
-      "sha256": "c9eaf9f734c4b21a3a0ca01c723021856579a86d120142ed6196aa9cf2d901da",
+      "size": 24169582,
+      "sha256": "9359b49035cd3f2b6d95414f4f7958eacdb9091f81e081f30a59d5d285cb9b84",
       "url": "https://github.com/amiel767/Sample-Pack/releases/download/v1/ep_rhodes.bin"
     },
     {
@@ -309,6 +309,96 @@
       "size": 4553833,
       "sha256": "1e7579fbeadb3e55e24d3affa5ee729c2e4ed88012e04ec4601eae02bc0a18a9",
       "url": "https://github.com/amiel767/Sample-Pack/releases/download/v1/reverse.bin"
+    },
+    {
+      "id": "piano.amber",
+      "name": "Amber Upright",
+      "instrument": "piano",
+      "file": "amber.bin",
+      "size": 28285561,
+      "sha256": "e664f95dee85fac1d163467b446abd31d7dcb1f28a662eec9aa77ab14494ae3c",
+      "url": "https://github.com/amiel767/Sample-Pack/releases/download/v1/amber.bin"
+    },
+    {
+      "id": "piano.felt",
+      "name": "Felt Upright",
+      "instrument": "piano",
+      "file": "felt.bin",
+      "size": 46781709,
+      "sha256": "e194fc9e80b81998283a5d96c488ba8b210c0df00d434740c8b149cb586f5a84",
+      "url": "https://github.com/amiel767/Sample-Pack/releases/download/v1/felt.bin"
+    },
+    {
+      "id": "piano.balladgrand",
+      "name": "Ballad Grand",
+      "instrument": "piano",
+      "file": "balladgrand.bin",
+      "size": 19965006,
+      "sha256": "89b28f06579ad390a1f5f2e839882c2e1cd19ba2171989904cbb2179c9b88b70",
+      "url": "https://github.com/amiel767/Sample-Pack/releases/download/v1/balladgrand.bin"
+    },
+    {
+      "id": "piano.imperial",
+      "name": "Imperial Grand",
+      "instrument": "piano",
+      "file": "imperial.bin",
+      "size": 29984556,
+      "sha256": "79f85d78d71a5ffd1c0b14bfab96ac7f61b84e17df7f9054dca5aa6b4401ffcb",
+      "url": "https://github.com/amiel767/Sample-Pack/releases/download/v1/imperial.bin"
+    },
+    {
+      "id": "ep.rhodes2",
+      "name": "Rhodes II",
+      "instrument": "ep",
+      "file": "ep_rhodes2.bin",
+      "size": 48781762,
+      "sha256": "f78b9268c29a8a622b42c796159e2a03868b341e66fca447a14ed9d3d577fa6f",
+      "url": "https://github.com/amiel767/Sample-Pack/releases/download/v1/ep_rhodes2.bin"
+    },
+    {
+      "id": "ep.dx",
+      "name": "DX Electric",
+      "instrument": "ep",
+      "file": "ep_dx.bin",
+      "size": 33999864,
+      "sha256": "fcac8cc0ac0002e92478e06e2222e30d26e881d249429f124254f32055659d3d",
+      "url": "https://github.com/amiel767/Sample-Pack/releases/download/v1/ep_dx.bin"
+    },
+    {
+      "id": "ep.clavi",
+      "name": "Clavinet",
+      "instrument": "ep",
+      "file": "clavi.bin",
+      "size": 9364740,
+      "sha256": "4181540bec834f69bd16e8683806e5f509f5e661bf5848ec78328cf80caa75aa",
+      "url": "https://github.com/amiel767/Sample-Pack/releases/download/v1/clavi.bin"
+    },
+    {
+      "id": "ep.claviwah",
+      "name": "Clav Wah",
+      "instrument": "ep",
+      "file": "claviwah.bin",
+      "size": 5079983,
+      "sha256": "4e3d2e465e6ff416574ff9ccffadd67833442107681c5c80145415f73da9e3b3",
+      "url": "https://github.com/amiel767/Sample-Pack/releases/download/v1/claviwah.bin"
+    },
+    {
+      "id": "ep.fmcristal",
+      "name": "FM Crystal",
+      "instrument": "ep",
+      "file": "fmcristal.bin",
+      "size": 11084046,
+      "sha256": "fbb96a225ce22c25bc9611cfcbbf29f2f2577d525eefa5e7de1ae9f55c78ba62",
+      "url": "https://github.com/amiel767/Sample-Pack/releases/download/v1/fmcristal.bin"
+    },
+    {
+      "id": "ep.accordion",
+      "name": "Accordion",
+      "instrument": "ep",
+      "file": "accordion.bin",
+      "size": 56843245,
+      "sha256": "f6fad43e6673be42f4d575f452c058bb2f1a239335a0e7306c265248c51b6e13",
+      "url": "https://github.com/amiel767/Sample-Pack/releases/download/v1/accordion.bin"
     }
   ]
 }
