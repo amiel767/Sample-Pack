@@ -5,6 +5,7 @@
    "id": "piano.grand",
    "name": "Grand Piano",
    "instrument": "piano",
+   "file": "piano.bin",
    "size": 31059868,
    "sha256": "212947600d3b95f682f63e538c58534224cdc99f71286c63dd32ce864309192f",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/piano.bin"
@@ -13,6 +14,7 @@
    "id": "piano.upright",
    "name": "Upright Piano",
    "instrument": "piano",
+   "file": "upright.bin",
    "size": 145389524,
    "sha256": "1a45cb50e7bd677e4bf7f1d7e38a19edbddef7914bd330e30b7d418c8b12c807",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/upright.bin"
@@ -21,6 +23,7 @@
    "id": "piano.black_upright",
    "name": "Black Upright",
    "instrument": "piano",
+   "file": "piano.black_upright.bin",
    "size": 29862038,
    "sha256": "53f8275d95bd79f58a12eda2b757a55b538dd681125ea078948ca884e782fe9d",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/piano.black_upright.bin"
@@ -29,6 +32,7 @@
    "id": "piano.studio_upright",
    "name": "Studio Upright",
    "instrument": "piano",
+   "file": "studio_upright.bin",
    "size": 26139506,
    "sha256": "9ef7f010db917c30cd5d02a1f273be0fe43bb763c74cf86033047471de7006a8",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/studio_upright.bin"
@@ -37,6 +41,7 @@
    "id": "piano.amber",
    "name": "Amber Upright",
    "instrument": "piano",
+   "file": "piano.amber.bin",
    "size": 28285561,
    "sha256": "e664f95dee85fac1d163467b446abd31d7dcb1f28a662eec9aa77ab14494ae3c",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/piano.amber.bin"
@@ -45,6 +50,7 @@
    "id": "piano.felt",
    "name": "Felt Upright",
    "instrument": "piano",
+   "file": "piano.felt.bin",
    "size": 46781709,
    "sha256": "e194fc9e80b81998283a5d96c488ba8b210c0df00d434740c8b149cb586f5a84",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/piano.felt.bin"
@@ -53,6 +59,7 @@
    "id": "piano.balladgrand",
    "name": "Ballad Grand",
    "instrument": "piano",
+   "file": "piano.balladgrand.bin",
    "size": 19965006,
    "sha256": "89b28f06579ad390a1f5f2e839882c2e1cd19ba2171989904cbb2179c9b88b70",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/piano.balladgrand.bin"
@@ -61,6 +68,7 @@
    "id": "piano.imperial",
    "name": "Imperial Grand",
    "instrument": "piano",
+   "file": "piano.imperial.bin",
    "size": 29984556,
    "sha256": "79f85d78d71a5ffd1c0b14bfab96ac7f61b84e17df7f9054dca5aa6b4401ffcb",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/piano.imperial.bin"
@@ -69,6 +77,7 @@
    "id": "ep.tines",
    "name": "Tines EP",
    "instrument": "ep",
+   "file": "tines.bin",
    "size": 17090236,
    "sha256": "e4230991ab0d2ae4b846c8f6e87646341aa45079a3199ce524ae1dd46ee6fd32",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/tines.bin"
@@ -77,6 +86,7 @@
    "id": "ep.ballad",
    "name": "Ballad EP",
    "instrument": "ep",
+   "file": "ep_ballad.bin",
    "size": 5284761,
    "sha256": "0c2833004109d18a3b112e0c96e15b35c14cfcc18adadcc1eda8188d2b4ecc2d",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/ep_ballad.bin"
@@ -85,6 +95,7 @@
    "id": "ep.ballad2",
    "name": "Ballad EP 2",
    "instrument": "ep",
+   "file": "ep_ballad2.bin",
    "size": 5555324,
    "sha256": "10900a13765063acab34be1d2d98681f2fb1fdfdf72fa2e7c2e2a16dacee2dc9",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/ep_ballad2.bin"
@@ -93,6 +104,7 @@
    "id": "ep.rhodes",
    "name": "Rhodes",
    "instrument": "ep",
+   "file": "ep_rhodes.bin",
    "size": 24169582,
    "sha256": "9359b49035cd3f2b6d95414f4f7958eacdb9091f81e081f30a59d5d285cb9b84",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/ep_rhodes.bin"
@@ -101,6 +113,7 @@
    "id": "ep.rhodes2",
    "name": "Rhodes II",
    "instrument": "ep",
+   "file": "ep.rhodes2.bin",
    "size": 48781762,
    "sha256": "f78b9268c29a8a622b42c796159e2a03868b341e66fca447a14ed9d3d577fa6f",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/ep.rhodes2.bin"
@@ -109,6 +122,7 @@
    "id": "ep.dx",
    "name": "DX Electric",
    "instrument": "ep",
+   "file": "ep.dx.bin",
    "size": 33999864,
    "sha256": "fcac8cc0ac0002e92478e06e2222e30d26e881d249429f124254f32055659d3d",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/ep.dx.bin"
@@ -117,6 +131,7 @@
    "id": "ep.clavi",
    "name": "Clavinet",
    "instrument": "ep",
+   "file": "ep.clavi.bin",
    "size": 9364740,
    "sha256": "4181540bec834f69bd16e8683806e5f509f5e661bf5848ec78328cf80caa75aa",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/ep.clavi.bin"
@@ -125,6 +140,7 @@
    "id": "ep.claviwah",
    "name": "Clav Wah",
    "instrument": "ep",
+   "file": "ep.claviwah.bin",
    "size": 5079983,
    "sha256": "4e3d2e465e6ff416574ff9ccffadd67833442107681c5c80145415f73da9e3b3",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/ep.claviwah.bin"
@@ -133,6 +149,7 @@
    "id": "ep.fmcristal",
    "name": "FM Crystal",
    "instrument": "ep",
+   "file": "ep.fmcristal.bin",
    "size": 11084046,
    "sha256": "fbb96a225ce22c25bc9611cfcbbf29f2f2577d525eefa5e7de1ae9f55c78ba62",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/ep.fmcristal.bin"
@@ -141,6 +158,7 @@
    "id": "ep.accordion",
    "name": "Accordion",
    "instrument": "ep",
+   "file": "ep.accordion.bin",
    "size": 56843245,
    "sha256": "f6fad43e6673be42f4d575f452c058bb2f1a239335a0e7306c265248c51b6e13",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/ep.accordion.bin"
@@ -149,6 +167,7 @@
    "id": "sax.soprano",
    "name": "Soprano Sax",
    "instrument": "sax",
+   "file": "sax_sop.bin",
    "size": 5637574,
    "sha256": "7dfbe016953917917b5c4084a13e9e0cf8f1b1a51c3d2586ff527580f7833cc2",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/sax_sop.bin"
@@ -157,6 +176,7 @@
    "id": "sax.alto",
    "name": "Alto Sax",
    "instrument": "sax",
+   "file": "sax_alt.bin",
    "size": 6614186,
    "sha256": "56dcfdfa2bb54f943ab25d45c7abc0cefb6afec4b367b066f05c13e727d25e67",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/sax_alt.bin"
@@ -165,6 +185,7 @@
    "id": "sax.tenor",
    "name": "Tenor Sax",
    "instrument": "sax",
+   "file": "sax_ten.bin",
    "size": 2633678,
    "sha256": "575e37d69dd796b421681d13d79917f3ee8569b119d9bd1565a8ae9bd9d62a54",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/sax_ten.bin"
@@ -173,6 +194,7 @@
    "id": "sax.baritone",
    "name": "Baritone Sax",
    "instrument": "sax",
+   "file": "sax_bar.bin",
    "size": 5813406,
    "sha256": "43568cc055792495a2b4f756ae13f6b3f213b25709800182f941c23eb39e3cf3",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/sax_bar.bin"
@@ -181,6 +203,7 @@
    "id": "pad.synth",
    "name": "Synth",
    "instrument": "pad",
+   "file": "synth.bin",
    "size": 6432820,
    "sha256": "f19e10e2c1b6d0ca8fca7594a29b4ed8897143cd6ab3e3248d48fbd2996ad4d8",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/synth.bin"
@@ -189,6 +212,7 @@
    "id": "pad.worship",
    "name": "Worship Pad",
    "instrument": "pad",
+   "file": "worship_pad.bin",
    "size": 1568196,
    "sha256": "e2808ea56f8be472a68f4c31a81eec98ba5bf908db8c9a6896900a68dbe42314",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/worship_pad.bin"
@@ -197,6 +221,7 @@
    "id": "pad.ambient",
    "name": "Ambient",
    "instrument": "pad",
+   "file": "ambient.bin",
    "size": 3995597,
    "sha256": "65f4f6649d068777e39729b134970280bda2f393702a03310e1da9fbf66dc87a",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/ambient.bin"
@@ -205,6 +230,7 @@
    "id": "pad.oceans",
    "name": "Tide",
    "instrument": "pad",
+   "file": "tide.bin",
    "size": 4042287,
    "sha256": "41d86d6969e53161aff91d45e367e9e7473dd5bc68e1380dbfa4d5a514e995a2",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/tide.bin"
@@ -213,6 +239,7 @@
    "id": "pad.hillsong",
    "name": "Worship Pad 2",
    "instrument": "pad",
+   "file": "worship_pad2.bin",
    "size": 5603692,
    "sha256": "4588d98d8ee61353cc23d39febbb4d87eb16eca954984c2da675acc8adee7ea8",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/worship_pad2.bin"
@@ -221,6 +248,7 @@
    "id": "pad.particles",
    "name": "Granular",
    "instrument": "pad",
+   "file": "granular.bin",
    "size": 6801753,
    "sha256": "ae4976f86b67afdc40e9c87c7a3bd1aec0da9f2436994655e1204f28131ba863",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/granular.bin"
@@ -229,6 +257,7 @@
    "id": "pad.big_shimmer",
    "name": "Shimmer",
    "instrument": "pad",
+   "file": "shimmer.bin",
    "size": 2099577,
    "sha256": "e42d0d34f6e31bc58b0266fe148ea44d0b40afda63c982cfefa0641e7bf469ff",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/shimmer.bin"
@@ -237,6 +266,7 @@
    "id": "pad.reverse_piano",
    "name": "Reverse",
    "instrument": "pad",
+   "file": "reverse.bin",
    "size": 4553833,
    "sha256": "1e7579fbeadb3e55e24d3affa5ee729c2e4ed88012e04ec4601eae02bc0a18a9",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/reverse.bin"
@@ -245,6 +275,7 @@
    "id": "drumstation.xl",
    "name": "Drumstation Kit XL",
    "instrument": "drumstation",
+   "file": "drumstation.zip",
    "size": 7891386,
    "sha256": "251c8d5c982c78ac5afc8457cd4b311dd827c86abe6ed1c4d63f6740db9bed72",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/drumstation.zip"
@@ -253,6 +284,7 @@
    "id": "drumstation.newstage",
    "name": "New Stage Pads",
    "instrument": "drumstation",
+   "file": "drumstation_newstage.zip",
    "size": 101933,
    "sha256": "fb0e674702123eb510f6e456a79268b3ce150741b0c7c780205df6b6058b013c",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/drumstation_newstage.zip"
@@ -261,6 +293,7 @@
    "id": "brass.ensemble",
    "name": "Brass",
    "instrument": "brass",
+   "file": "brass.bin",
    "size": 19586260,
    "sha256": "ccdd36bb5c6e16d07646e710a98ef8d63fe491a5f451bea96baf8bdff9de3eb0",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/brass.bin"
@@ -269,6 +302,7 @@
    "id": "strings.ensemble",
    "name": "Strings",
    "instrument": "strings",
+   "file": "strings.bin",
    "size": 8721204,
    "sha256": "7a9d6798e06946627205dc46146acd9494fa32501df1daf0d0273005d2ed8e27",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/strings.bin"
