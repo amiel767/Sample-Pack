@@ -1,26 +1,41 @@
-# Sample Pack — Æther Keys
+# Sample Packs
 
-Banques d'échantillons pour l'application **Æther Keys**, séparées de l'APK.
+Audio pack assets for **SoundStage Mixer**, published outside the APK.
 
-| Pack | Instrument | Taille |
+## How the app fetches a pack
+
+1. The app reads [`manifest.json`](manifest.json) from `main`.
+2. Each entry carries `id`, `name`, `instrument`, `size`, `sha256` and `url`.
+3. The app downloads `url` and verifies `sha256` before installing.
+4. A pack already present on the device is skipped, so a download only fetches what is missing.
+
+`manifest.json` is the single source of truth. The release tag inside the URLs is an
+implementation detail; the app never reads a tag directly.
+
+## Contents
+
+| Instrument | Packs | Size |
 |---|---|---|
-| Grand Piano | Piano à queue | 31 Mo |
-| Upright Piano | Piano droit | 32 Mo |
-| Soprano / Alto / Tenor / Baritone Sax | Sax | 3–7 Mo chacun |
-| Drumstation Kit XL | Batterie (Drumstation) | 8 Mo |
+| Piano | 8 | 344 MB |
+| Electric piano | 10 | 194 MB |
+| Pad | 8 | 30 MB |
+| Sax | 4 | 20 MB |
+| Drumstation | 2 | 8 MB |
+| Brass | 1 | 19 MB |
+| Strings | 1 | 8 MB |
+| **Total** | **34** | **636 MB** |
 
-Les **pianos électriques (EP)** restent embarqués dans l'APK, tout comme le kit
-Drumstation de base (58 instruments, 1,2 Mo). Le pack XL l'enrichit : il ajoute
-près de 900 kicks, caisses claires, charlestons, toms et percussions issus de
-trois banques, et se télécharge depuis la fenêtre des packs de la Drumstation.
+## Publishing a pack
 
-## Comment l'app récupère les packs
+1. Build the pack binary.
+2. Add or replace its entry in `manifest.json`, taking `size` and `sha256` from the file.
+3. Upload the asset to the current release. Releases here are immutable, so a changed
+   set ships under a new tag and every URL in the manifest moves with it.
+4. Commit `manifest.json`.
 
-L'app lit `manifest.json` puis télécharge chaque banque depuis les assets de la
-[release v1](../../releases/tag/v1). Chaque entrée porte `size` et `sha256` : le
-téléchargement est vérifié avant d'être installé.
+`tools/samplepack/` in the app repository automates steps 2 and 3.
 
 ## Licence
 
-Les codes, samples et éléments ont été créés et travaillés par l'équipe et
-plusieurs indépendants soutenant le projet.
+Codes, samples and artwork were produced by the project team and by independent
+contributors supporting the project.
