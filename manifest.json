@@ -1,5 +1,5 @@
 {
- "version": 9,
+ "version": 10,
  "packs": [
   {
    "id": "piano.grand",
@@ -306,6 +306,177 @@
    "size": 8721204,
    "sha256": "7a9d6798e06946627205dc46146acd9494fa32501df1daf0d0273005d2ed8e27",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v5/strings.bin"
+  },
+  {
+   "id": "piano.imperial_grand",
+   "name": "Imperial Grand",
+   "instrument": "piano",
+   "file": "imperial_grand.bin",
+   "size": 264632186,
+   "sha256": "eba1f1836a1572dd9f6124f5278042f649ca36fab5400091bfbc38be7879c129",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/imperial_grand.bin"
+  },
+  {
+   "id": "piano.cfx",
+   "name": "CFX Concert",
+   "instrument": "piano",
+   "file": "cfx_piano.bin",
+   "size": 238704314,
+   "sha256": "2bc545030de2d9b412535a694a63a1480cd130ea4215d76b821b11a709b01866",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/cfx_piano.bin"
+  },
+  {
+   "id": "piano.full_concert",
+   "name": "Full Concert Grand",
+   "instrument": "piano",
+   "file": "full_concert_grand.bin",
+   "size": 38017979,
+   "sha256": "67c204d4cecab2637535d36e2d87b5b6c7c937ca4397cd74a586b4cd62332464",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/full_concert_grand.bin"
+  },
+  {
+   "id": "piano.upright_full",
+   "name": "Upright",
+   "instrument": "piano",
+   "file": "upright_piano.bin",
+   "size": 39186620,
+   "sha256": "4d294ce4401d63d908e4878827d1a00ef611da48a3a3c4170af11edb4a2e32e7",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/upright_piano.bin"
+  },
+  {
+   "id": "piano.montage",
+   "name": "Montage Grand",
+   "instrument": "piano",
+   "file": "montage_grand.bin",
+   "size": 43061318,
+   "sha256": "135b38b72d23fe30afe1d147e88f6ac30650fc68c2d2b7a27efe75295145db93",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/montage_grand.bin"
+  },
+  {
+   "id": "ep.cp80s",
+   "name": "CP-80 Electric",
+   "instrument": "ep",
+   "file": "cp80s_e_piano.bin",
+   "size": 22310443,
+   "sha256": "19e49416b62d9706719ba2419dc3fbb607ad20d64146ef1d83fa28b1849e2700",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/cp80s_e_piano.bin"
+  },
+  {
+   "id": "ep.ballad_full",
+   "name": "Ballad Electric",
+   "instrument": "ep",
+   "file": "ballad.bin",
+   "size": 43939683,
+   "sha256": "81856ebbc307a32a084f225efa01839710231c95a5be1cf5627f3052f23cd12f",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/ballad.bin"
+  },
+  {
+   "id": "ep.rhodes73",
+   "name": "Rhodes 73",
+   "instrument": "ep",
+   "file": "rhodes73.bin",
+   "size": 13767096,
+   "sha256": "70bcf35ea79f225cb610e740aae9982b3a1318605801dc5b0471835a698e3045",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/rhodes73.bin"
+  },
+  {
+   "id": "ep.rhodes75",
+   "name": "Rhodes 75",
+   "instrument": "ep",
+   "file": "rhodes75.bin",
+   "size": 13146598,
+   "sha256": "674da3b5bb84d2c3f4432b66cfd7a379ff4a24252b1a2049e7add751339e8f6a",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/rhodes75.bin"
+  },
+  {
+   "id": "ep.rhodes78",
+   "name": "Rhodes 78",
+   "instrument": "ep",
+   "file": "rhodes78.bin",
+   "size": 11777754,
+   "sha256": "b8e29e155f6943b4ba6688861b5dd69172e72a06d2b0baaa602d220354a950de",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/rhodes78.bin"
+  },
+  {
+   "id": "ep.clavinet",
+   "name": "Clavinet",
+   "instrument": "ep",
+   "file": "clavinet.bin",
+   "size": 7036643,
+   "sha256": "76abd812bb509be321243b220175d2c17d97b486946afb9f56980ce6a06d338b",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/clavinet.bin"
+  },
+  {
+   "id": "ep.dx7",
+   "name": "DX7 Electric",
+   "instrument": "ep",
+   "file": "dx7.bin",
+   "size": 83371674,
+   "sha256": "cc26b417e488a62590ab73c209f57bc28947c1791f04ad24f57b5a7ebc9696fe",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/dx7.bin"
+  },
+  {
+   "id": "ep.fm_rhodes",
+   "name": "FM Rhodes",
+   "instrument": "ep",
+   "file": "fm_rhodes.bin",
+   "size": 46644116,
+   "sha256": "92c879291ec3a5afc387dbd6fc53231b5fe0bfecf8d85de1efb558e37dbe7a64",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/fm_rhodes.bin"
+  },
+  {
+   "id": "strings.rich",
+   "name": "Rich Strings",
+   "instrument": "strings",
+   "file": "strings_rich.bin",
+   "size": 149808002,
+   "sha256": "103d9c94bc4a38e2eec4932a05e375420c9c20de9365ef25e83667094074de5e",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/strings_rich.bin"
+  },
+  {
+   "id": "strings.orchestral",
+   "name": "Orchestral Strings",
+   "instrument": "strings",
+   "file": "strings_brass.bin",
+   "size": 197200429,
+   "sha256": "f686e28b56abfe8722707f5486f68f8f92e78df30a9622f5108e21bb8d71fcc0",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/strings_brass.bin"
+  },
+  {
+   "id": "strings.chamber",
+   "name": "Chamber Strings",
+   "instrument": "strings",
+   "file": "strings_chamber.bin",
+   "size": 97229162,
+   "sha256": "9e52818532c919b29c85914f279cb0930455786b722be1044fd92ded13f02225",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/strings_chamber.bin"
+  },
+  {
+   "id": "brass.mellow",
+   "name": "Mellow Brass",
+   "instrument": "brass",
+   "file": "brass_mellow.bin",
+   "size": 8068589,
+   "sha256": "febff1256efa17ab5cc0129cd8f191ebb5c5a07ad8b63d065a54d1363dd984b5",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/brass_mellow.bin"
+  },
+  {
+   "id": "guitar.steel",
+   "name": "Steel Guitar",
+   "instrument": "guitar",
+   "file": "guitar_steel.bin",
+   "size": 1614824,
+   "sha256": "4f0d6e5157423f82b32eb8decf2d1737cdebc306dc4ab2946302ee13602ca3bf",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/guitar_steel.bin"
+  },
+  {
+   "id": "guitar.bass",
+   "name": "Active Bass",
+   "instrument": "guitar",
+   "file": "guitar_active.bin",
+   "size": 1399302,
+   "sha256": "db901fefd152287ec4074092b4a9192ddd4114f03dc928146990d9d41353b578",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/guitar_active.bin"
   }
  ]
 }
