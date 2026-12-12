@@ -171,6 +171,177 @@
    "size": 1399302,
    "sha256": "db901fefd152287ec4074092b4a9192ddd4114f03dc928146990d9d41353b578",
    "url": "https://github.com/amiel767/Sample-Pack/releases/download/v8/guitar_active.bin"
+  },
+  {
+   "id": "pad.ambient_3",
+   "name": "Ambient 3",
+   "instrument": "pad",
+   "file": "ambient_3.bin",
+   "size": 5500292,
+   "sha256": "6fee7789730074bcacf776d850d98885e38e4c03c962fedd329df06f85745a73",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/ambient_3.bin"
+  },
+  {
+   "id": "pad.analog_mtg",
+   "name": "Analog MTG",
+   "instrument": "pad",
+   "file": "analog_mtg.bin",
+   "size": 11485040,
+   "sha256": "2980c120f44a95a458c813db7f481113520f52f6aa012e6805f76645fa47bf2d",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/analog_mtg.bin"
+  },
+  {
+   "id": "pad.analog_warm",
+   "name": "Analog Warm",
+   "instrument": "pad",
+   "file": "analog_warm.bin",
+   "size": 7887132,
+   "sha256": "8dd70ee11d53a3242f50874671d2d5af398d9e47bb6818000cdf60b91e809f91",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/analog_warm.bin"
+  },
+  {
+   "id": "pad.angels",
+   "name": "Angels",
+   "instrument": "pad",
+   "file": "angels.bin",
+   "size": 1945944,
+   "sha256": "4c4e2023aa6ec886efb994b64b3c4d1dc6dcad304ed30493e56342639218d1bf",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/angels.bin"
+  },
+  {
+   "id": "pad.atmosfera",
+   "name": "Atmosfera",
+   "instrument": "pad",
+   "file": "atmosfera.bin",
+   "size": 21279220,
+   "sha256": "b313b06ad04710d6ccb1c017ae11ac90c10a1f3f2bc63af8eae63392741c8e96",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/atmosfera.bin"
+  },
+  {
+   "id": "pad.big_sky",
+   "name": "Big Sky",
+   "instrument": "pad",
+   "file": "big_sky.bin",
+   "size": 14804426,
+   "sha256": "9a5aa94fc74db221bad03c39890afa327e7047b8cd0074d73b3807bf770a31d8",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/big_sky.bin"
+  },
+  {
+   "id": "pad.cloud_shimmer",
+   "name": "Cloud Shimmer",
+   "instrument": "pad",
+   "file": "cloud_shimmer.bin",
+   "size": 29742458,
+   "sha256": "88372661cf721983abbbf7ee47f3a5f0c3592695fe330545df128e51a5b954e4",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/cloud_shimmer.bin"
+  },
+  {
+   "id": "pad.dark_light",
+   "name": "Dark Light",
+   "instrument": "pad",
+   "file": "dark_light.bin",
+   "size": 6766574,
+   "sha256": "dde5d4297c3eb83f13a02c64d26d7d279cd0f7d686fdd5381d409f8176d26ec7",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/dark_light.bin"
+  },
+  {
+   "id": "pad.hillsong",
+   "name": "Hillsong",
+   "instrument": "pad",
+   "file": "hillsong.bin",
+   "size": 12678670,
+   "sha256": "de31b546ff4c1fdfac61ecada3cc65ffc564c99cc11ab2c5718953c0e295a015",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/hillsong.bin"
+  },
+  {
+   "id": "pad.iridium_fractal",
+   "name": "Iridium Fractal",
+   "instrument": "pad",
+   "file": "iridium_fractal.bin",
+   "size": 5946551,
+   "sha256": "b0ea7a41fc8b0662a59434116ccd3b21ac62c38e9ee8f3a583273bd73a9a3738",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/iridium_fractal.bin"
+  },
+  {
+   "id": "pad.juno_warm",
+   "name": "Juno Warm",
+   "instrument": "pad",
+   "file": "juno_warm.bin",
+   "size": 801700,
+   "sha256": "10712c2c0e418e9c262d8c9f28075a138c9e03b62df76143aa1f542fec8f901b",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/juno_warm.bin"
+  },
+  {
+   "id": "pad.majesty",
+   "name": "Majesty",
+   "instrument": "pad",
+   "file": "majesty.bin",
+   "size": 8518441,
+   "sha256": "2dc3a75955d9a764ff59a62121016b9f9a72076887a4c9b1f551e0b78fe5373f",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/majesty.bin"
+  },
+  {
+   "id": "pad.nord_ambient",
+   "name": "Nord Ambient",
+   "instrument": "pad",
+   "file": "nord_ambient.bin",
+   "size": 11949521,
+   "sha256": "a9323b9bb42d16ddba31517cacae8dad35ce3eff307b548eedac50d4420b639b",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/nord_ambient.bin"
+  },
+  {
+   "id": "pad.oceans",
+   "name": "Oceans",
+   "instrument": "pad",
+   "file": "oceans.bin",
+   "size": 7497555,
+   "sha256": "00dd4be45681ce4a21776e50fb395f3a631c7bc41048fa74482e204d2b9cceb6",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/oceans.bin"
+  },
+  {
+   "id": "pad.reverse_fx",
+   "name": "Reverse FX",
+   "instrument": "pad",
+   "file": "reverse_fx.bin",
+   "size": 19464712,
+   "sha256": "d5adc493b36667a8281236219548fded41a4b6db83963b37f1790955e6a3e4fc",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/reverse_fx.bin"
+  },
+  {
+   "id": "pad.shimmer_dark",
+   "name": "Shimmer Dark",
+   "instrument": "pad",
+   "file": "shimmer_dark.bin",
+   "size": 1592924,
+   "sha256": "0408d9dc630ebb88fdcf0f3c975e6f773dafbf0830c96854e377322cc229f978",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/shimmer_dark.bin"
+  },
+  {
+   "id": "pad.synth_strings",
+   "name": "Synth Strings",
+   "instrument": "pad",
+   "file": "synth_strings.bin",
+   "size": 7172292,
+   "sha256": "fde9533b906a5a87a1c7512387f7334bac75fcab95e0814913debb9b0450aa19",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/synth_strings.bin"
+  },
+  {
+   "id": "pad.warm",
+   "name": "Warm",
+   "instrument": "pad",
+   "file": "warm.bin",
+   "size": 7256920,
+   "sha256": "c71ea306095e6b57deb273392278938d8b1d12bcf1057c7d7ccdb6a45ff0b2c6",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/warm.bin"
+  },
+  {
+   "id": "pad.wv_pad",
+   "name": "WV Pad",
+   "instrument": "pad",
+   "file": "wv_pad.bin",
+   "size": 5736941,
+   "sha256": "59db4bbfc827f6bebc78d3636d5f3c2878c7122bdc5127480f93cec0d09bbd0f",
+   "url": "https://github.com/amiel767/Sample-Pack/releases/download/v9/wv_pad.bin"
   }
  ]
 }
